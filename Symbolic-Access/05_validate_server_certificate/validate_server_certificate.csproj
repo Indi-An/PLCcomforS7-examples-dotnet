@@ -9,7 +9,7 @@
 
 
 	<ItemGroup>
-		<PackageReference Include="PLCcomForS7" Version="17.1.*" />
+		<PackageReference Include="PLCcomForS7" Version="17.2.*" />
 	</ItemGroup>
 
 </Project>

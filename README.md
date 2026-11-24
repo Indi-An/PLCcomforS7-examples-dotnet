@@ -58,7 +58,7 @@ For a full list of supported features, detailed descriptions, and compatibility 
 Install-Package PLCcomForS7
 ```
 
-The examples reference **PLCcom for S7 version 17** (`17.1.*`). Version 17 requires a license key for version 17.
+The examples reference **PLCcom for S7 version 17** (`17.2.*`). Version 17 requires a license key for version 17.
 
 ## ⚠️ Important Safety Notice
 
